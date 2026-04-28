@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 96.5%;
+  --foreground: 222.2 47.4% 11.2%;
+  --primary: 175 59% 26%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 9.7% 46.9%;
+  --accent: 175 59% 26%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 75% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214.3 16.3% 91.4%;
+  --radius: 0.5rem;
+  --success: 145 58% 46%;
+  --warning: 24 87% 62%;
+  --input: 214.3 16.3% 91.4%;
+  --ring: 175 59% 26%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 47.4% 11.2%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 47.4% 11.2%;
+}
+
+.dark {
+  --background: 222.2 84% 4.4%;
+  --foreground: 210 40% 98%;
+  --primary: 175 59% 36%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 217.2 32.6% 17.5%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --accent: 175 59% 36%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217.2 32.6% 17.5%;
+  --success: 145 58% 46%;
+  --warning: 24 87% 62%;
+  --input: 217.2 32.6% 17.5%;
+  --ring: 175 59% 36%;
+  --card: 222.2 84% 4.4%;
+  --card-foreground: 210 40% 98%;
+  --popover: 222.2 84% 4.4%;
+  --popover-foreground: 210 40% 98%;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+}
+
+main {
+  min-height: 100vh;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
